@@ -8,8 +8,8 @@
 
 
 ## Fluffiger Kaiserschmarrn 🇦🇹 (4 Personen)
-![](https://www.cropsfrozenfoods.com/public/Fruit/Recipes/Kaiserschmarrn-with-compote_with-frozen-red-currants-apple-LR-3.jpg)
-- 6 Eier (Größe M)
+<img src="[drawing.jpg](https://www.cropsfrozenfoods.com/public/Fruit/Recipes/Kaiserschmarrn-with-compote_with-frozen-red-currants-apple-LR-3.jpg)" alt="Kaiserschmarrn" style="max-width:350px;"/>
+- 6 Eier
 - 190 g glattes Mehl
 - 300 ml Milch
 - 1½ EL Zucker
