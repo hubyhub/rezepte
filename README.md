@@ -7,6 +7,27 @@
 * [Spanisches Omelette](https://youtube.com/shorts/bSERj23wFzs?si=HBEdwooxCStzM1KQ)
 
 
+## Fluffiger Kaiserschmarrn 🇦🇹 (4 Personen)
+![](https://www.cropsfrozenfoods.com/public/Fruit/Recipes/Kaiserschmarrn-with-compote_with-frozen-red-currants-apple-LR-3.jpg)
+- 6 Eier (Größe M)
+- 190 g glattes Mehl
+- 300 ml Milch
+- 1½ EL Zucker
+- 1 Prise Salz
+- 1½ Päckchen Vanillezucker
+- 45 g Butter
+- 2 EL Rosinen (optional)
+- 1–2 EL Rum (optional)
+- Staubzucker zum Bestreuen
+- 1–2 TL Zucker zum Karamellisieren
+
+#### Zubereitung
+1. für den Teig Eier trennen und Eidotter mit Milch, Mehl, Vanillezucker und Salz glatt verrühren.
+2. Eischnee mit Zucker schlagen und unter die Dottermasse heben (optional mit rosinen)
+3. Butter in Pfanne schmelzen und Teig 2–3 Minuten anbacken.
+4. Danach Pfanne im Backrohr etwa 10–12 Minuten bei 180 °C backen
+5. Danach zwei Gabeln in mundgerechte Stücke reißen und mit butter und 1–2 TL Zucker karamellisieren.
+Mit reichlich Staubzucker bestreuen.
 
 
 ## Erdäpfelgulasch (4 Personen)
