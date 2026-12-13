@@ -9,17 +9,18 @@
 
 ## Fluffiger Kaiserschmarrn 🇦🇹 (4 Personen)
 <img src="https://www.cropsfrozenfoods.com/public/Fruit/Recipes/Kaiserschmarrn-with-compote_with-frozen-red-currants-apple-LR-3.jpg" alt="Kaiserschmarrn" width="350px" />
-- 6 Eier
-- 190 g glattes Mehl
-- 300 ml Milch
-- 1½ EL Zucker
-- 1 Prise Salz
-- 1½ Päckchen Vanillezucker
-- 45 g Butter
-- 2 EL Rosinen (optional)
-- 1–2 EL Rum (optional)
-- Staubzucker zum Bestreuen
-- 1–2 TL Zucker zum Karamellisieren
+#### Zutaten
+* 6 Eier
+* 190 g glattes Mehl
+* 300 ml Milch
+* 1½ EL Zucker
+* 1 Prise Salz
+* 1½ Päckchen Vanillezucker
+* 45 g Butter
+* 2 EL Rosinen (optional)
+* 1–2 EL Rum (optional)
+* Staubzucker zum Bestreuen
+* 1–2 TL Zucker zum Karamellisieren
 
 #### Zubereitung
 1. für den Teig Eier trennen und Eidotter mit Milch, Mehl, Vanillezucker und Salz glatt verrühren.
@@ -32,6 +33,8 @@ Mit reichlich Staubzucker bestreuen.
 
 ## Erdäpfelgulasch (4 Personen)
 
+<img src="https://www.spar.at/content/dam/spardam/at/recipe/mahlzeit-2023/mahlzeit-5-23/erdaepfel/erdaepfelgulasch.jpg/jcr:content/renditions/responsive.968.545.noborder.c91b6fbfa880d35f.jpg" alt="Gulasch" width="450px" />
+#### Zutaten
 * 800 Gramm festkochende oder vorwiegend festkochende Erdäpfel
 * 500–600 g Zwiebeln
 * 2–3 EL Öl oder Butter
