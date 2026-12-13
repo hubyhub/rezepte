@@ -34,6 +34,7 @@ Mit reichlich Staubzucker bestreuen.
 ## Erdäpfelgulasch (4 Personen)
 
 <img src="https://www.spar.at/content/dam/spardam/at/recipe/mahlzeit-2023/mahlzeit-5-23/erdaepfel/erdaepfelgulasch.jpg/jcr:content/renditions/responsive.968.545.noborder.c91b6fbfa880d35f.jpg" alt="Gulasch" width="450px" />
+
 #### Zutaten
 * 800 Gramm festkochende oder vorwiegend festkochende Erdäpfel
 * 500–600 g Zwiebeln
