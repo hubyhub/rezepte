@@ -6,6 +6,39 @@
 * [souffle omelet  & Chocolate Lava Cake](https://youtube.com/shorts/-uwGhSXenJc?si=QELohWpSzkgoryKe)
 * [Spanisches Omelette](https://youtube.com/shorts/bSERj23wFzs?si=HBEdwooxCStzM1KQ)
 
+
+
+
+## Erdäpfelgulasch (4 Personen)
+
+* 800 Gramm festkochende oder vorwiegend festkochende Erdäpfel
+* 500–600 g Zwiebeln
+* 2–3 EL Öl oder Butter
+* 3 EL edelsüßes Paprikapulver
+* 1 TL geräuchertes Paprikapulver!! für mehr Tiefe
+* 1 EL Tomatenmark
+* 2 Knoblauchzehen
+* 1 TL Majoran
+* 1 EL BalsamicoEssig
+* 600–700 ml Gemüsebrühe
+* Salz und Pfeffer
+
+1. Zwiebeln fein schneiden und in reichlich Öl 15 Minuten goldbraun rösten.<br>
+2. Tomatenmark & gepresster Knoblauch einrühren und etwas mitrösten
+3. Paprikapulver und Majoran dazugeben
+4. gleich mit Essig ablöschen.
+5. geviertelte Erdäpfel dazugeben, nicht zu groß, einige können ruhig kleiner sein
+6. Mit Gemüsebrühe aufgießen und ca 20–25 Minuten leicht köcheln lassen, bis die Erdäpfel weich sind. 
+
+#### Geheimtipps für besonders gutes Erdäpfelgulasch
+1. Mehr Zwiebeln: Lieber 600 g als nur 300 g.
+2. Paprika nicht verbrennen: Sonst wird das Gulasch bitter.
+3. Etwas Säure: Essig ist wichtig für den typischen Gulaschgeschmack.
+4. Räucherpaprika: Ein kleiner Teelöffel gibt eine angenehme, herzhafte Tiefe.
+5. Nicht zu viel Flüssigkeit: Die Sauce soll dick und kräftig sein.
+
+
+
 ## Schokotorte ohne Mehl
 [Original - Rezept](https://www.backenmachtgluecklich.de/rezepte/saftiger-schokoladenkuchen-ohne-mehl.html)
 
